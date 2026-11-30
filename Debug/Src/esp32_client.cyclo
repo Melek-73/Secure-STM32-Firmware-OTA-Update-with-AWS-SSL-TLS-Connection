@@ -1,0 +1,12 @@
+../Src/esp32_client.c:152:12:ascii_equal_nocase	5
+../Src/esp32_client.c:19:12:wait_any	11
+../Src/esp32_client.c:219:13:close_current_connection	2
+../Src/esp32_client.c:164:20:header_value.constprop	10
+../Src/esp32_client.c:95:12:ipd_get_byte.constprop	16
+../Src/esp32_client.c:136:12:read_http_header.part.0.constprop	5
+../Src/esp32_client.c:38:12:at_command.constprop	1
+../Src/esp32_client.c:45:5:esp32_client_test	1
+../Src/esp32_client.c:47:5:esp32_client_connect_wifi	11
+../Src/esp32_client.c:65:5:esp32_client_connect_server	5
+../Src/esp32_client.c:78:5:esp32_client_send_http	4
+../Src/esp32_client.c:229:5:esp32_client_download_asset	39

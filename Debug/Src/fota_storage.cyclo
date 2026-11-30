@@ -1,0 +1,16 @@
+../Src/fota_storage.c:34:12:flash_unlock_local	2
+../Src/fota_storage.c:74:13:flash_cache_refresh	3
+../Src/fota_storage.c:15:13:watchdog_refresh_raw	3
+../Src/fota_storage.c:92:12:metadata_valid	5
+../Src/fota_storage.c:23:12:flash_wait.constprop	6
+../Src/fota_storage.c:45:12:sector_erase_local	3
+../Src/fota_storage.c:60:12:program_word_local	4
+../Src/fota_storage.c:103:12:copy_flash_words.constprop	4
+../Src/fota_storage.c:198:5:fota_storage_recover_if_needed	9
+../Src/fota_storage.c:208:19:fota_storage_get_state	4
+../Src/fota_storage.c:220:5:fota_storage_application_confirmed	1
+../Src/fota_storage.c:221:5:fota_storage_was_rolled_back	1
+../Src/fota_storage.c:223:5:fota_storage_application_valid	11
+../Src/fota_storage.c:152:5:fota_storage_update	32
+../Src/fota_storage.c:247:6:fota_storage_refresh_watchdog	1
+../Src/fota_storage.c:252:6:fota_storage_start_trial_watchdog	2

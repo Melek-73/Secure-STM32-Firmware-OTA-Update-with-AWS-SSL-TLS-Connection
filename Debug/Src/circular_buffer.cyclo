@@ -1,0 +1,12 @@
+../Src/circular_buffer.c:112:13:uart_irq	7
+../Src/circular_buffer.c:30:6:circular_buffer_init	1
+../Src/circular_buffer.c:37:6:buffer_clear	4
+../Src/circular_buffer.c:47:5:buffer_peak	4
+../Src/circular_buffer.c:54:5:buffer_read	4
+../Src/circular_buffer.c:63:5:is_data	3
+../Src/circular_buffer.c:70:9:buffer_overflowed	3
+../Src/circular_buffer.c:76:6:buffer_write	4
+../Src/circular_buffer.c:87:6:buffer_send_string	3
+../Src/circular_buffer.c:93:5:is_response	8
+../Src/circular_buffer.c:121:6:USART1_IRQHandler	1
+../Src/circular_buffer.c:122:6:USART6_IRQHandler	1

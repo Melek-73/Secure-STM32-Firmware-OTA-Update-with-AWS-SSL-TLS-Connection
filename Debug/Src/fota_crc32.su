@@ -1,0 +1,2 @@
+../Src/fota_crc32.c:2:10:fota_crc32	12	static
+../Src/fota_crc32.c:14:10:fota_crc32_memory	0	static

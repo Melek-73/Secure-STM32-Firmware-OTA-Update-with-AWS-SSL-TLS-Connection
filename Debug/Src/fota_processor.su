@@ -1,0 +1,3 @@
+../Src/fota_processor.c:58:5:application_is_valid	0	static
+../Src/fota_processor.c:69:6:jump_to_app	24	static,ignoring_inline_asm
+../Src/fota_processor.c:96:6:firmware_update	168	static
